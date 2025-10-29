@@ -1,0 +1,12 @@
+openai
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+websockets
+pydub
+noisereduce
+librosa
+soundfile
+numpy
+requests
